@@ -80,10 +80,6 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9999;o
 #mob-nav{display:none;position:fixed;top:68px;left:0;right:0;background:rgba(12,10,7,.97);border-bottom:1px solid var(--line);padding:28px 40px;flex-direction:column;gap:18px;z-index:199}
 #mob-nav a{font-family:var(--ff-m);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:10px 0;border-bottom:1px solid var(--line)}
 #mob-nav .mob-cta{margin-top:8px;font-family:var(--ff-m);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--bg);background:var(--gold);padding:13px 24px;border-radius:3px;text-align:center;display:block}
-#mob-nav .mob-lang{display:flex;gap:0;border:1px solid var(--line2);border-radius:3px;overflow:hidden;margin-top:4px}
-#mob-nav .mob-lang button{flex:1;font-family:var(--ff-m);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);padding:10px;background:none;border:none;cursor:pointer}
-#mob-nav .mob-lang button.active{background:var(--line2);color:var(--text)}
-#mob-nav .mob-lang .lang-sep{width:1px;background:var(--line2);flex-shrink:0}
 
 /* ===== HERO ===== */
 #hero{min-height:100vh;padding-top:68px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:60px;overflow:hidden}
@@ -222,8 +218,9 @@ footer{padding:48px 0;border-top:1px solid var(--line);background:var(--bg)}
 /* ===== RESPONSIVE ===== */
 @media(max-width:960px){
   #hdr nav,#hdr .hdr-cta{display:none}
-  .hdr-ham{display:flex}
-  .lang-toggle{display:none}
+  .hdr-right{margin-left:auto}
+  .hdr-ham{display:flex;margin-left:12px}
+  .lang-toggle .lang-btn{padding:6px 9px;font-size:10px}
   #hero{grid-template-columns:1fr;min-height:auto}
   .hero-l{padding:80px 40px 40px}
   .hero-r{padding:0 40px 80px;max-width:440px;margin:0 auto}
@@ -278,11 +275,6 @@ footer{padding:48px 0;border-top:1px solid var(--line);background:var(--bg)}
   <a href="#testimonials"><span class="en">Testimonials</span><span class="pt">Depoimentos</span></a>
   <a href="#mentorship"><span class="en">Mentorship</span><span class="pt">Mentoria</span></a>
   <a href="#contact"><span class="en">Contact</span><span class="pt">Contato</span></a>
-  <div class="mob-lang">
-    <button class="lang-btn active" data-lang="en">EN</button>
-    <div class="lang-sep"></div>
-    <button class="lang-btn" data-lang="pt">PT</button>
-  </div>
   <a href="mailto:cezoturek@gmail.com" class="mob-cta"><span class="en">Get in Touch</span><span class="pt">Entrar em Contato</span></a>
 </div>
 
@@ -617,7 +609,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);background:var(--bg)}
         <div class="test-author">
           <span class="test-name">Holliens Rogers</span>
           <span class="test-role en">Masterclass student · Published novelist — Viver de Histórias</span>
-          <span class="test-role pt">Aluna de Masterclass · Autora publicada — Viver de Histórias</span>
+          <span class="test-role pt">Aluno de Masterclass · Autor publicado — Viver de Histórias</span>
         </div>
       </div>
 
@@ -724,12 +716,12 @@ footer{padding:48px 0;border-top:1px solid var(--line);background:var(--bg)}
         <div class="work-entry">
           <span class="work-company en">Education</span>
           <span class="work-company pt">Formação</span>
-          <h3 class="work-role en">Background in Literature &amp; Narrative Theory</h3>
-          <h3 class="work-role pt">Formação em Literatura &amp; Teoria Narrativa</h3>
+          <h3 class="work-role en">Filmmaking, Multimedia Production, Cultural Production &amp; Acting for Film and TV</h3>
+          <h3 class="work-role pt">Filmmaking, Produção Multimídia, Produção Cultural &amp; Atuação para Cinema e TV</h3>
           <span class="work-period en">Foundation</span>
           <span class="work-period pt">Base Acadêmica</span>
-          <p class="work-desc en">Formal background in literary criticism, narrative theory and classical story structure. Applied to contemporary fiction, screenwriting and interactive narrative.</p>
-          <p class="work-desc pt">Formação em crítica literária, teoria narrativa e estrutura clássica de história. Aplicada à ficção contemporânea, roteirismo e narrativa interativa.</p>
+          <p class="work-desc en">Formal background in filmmaking, multimedia production, cultural production and acting for film and television. Applied to story structure, screenwriting and narrative-driven media.</p>
+          <p class="work-desc pt">Formação em filmmaking, produção multimídia, produção cultural e atuação para cinema e TV. Aplicada à estrutura de história, roteirismo e mídia narrativa.</p>
         </div>
       </div>
     </div>
